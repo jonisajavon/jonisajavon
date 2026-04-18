@@ -41,4 +41,5 @@ Multithreading • Hardware Acceleration • Data Structures • Networking • 
 ## Contact
 
 LinkedIn: https://www.linkedin.com/in/jonathan-ajavon-b06bab223/
+
 Email: j_ajavon@hotmail.com
